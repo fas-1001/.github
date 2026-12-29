@@ -2,14 +2,19 @@
 
 # Introduction aux mégadonnées en sciences sociales
 
-**Université de Montréal** · Hiver 2027 · Antoine Lemor
+**Université de Montréal** · Hiver 2027 · Antoine Lemor  
+Jeudi de 12h30 à 15h29
 
-Ce cours propose une introduction à l'analyse des mégadonnées en sciences sociales. Y sont étudiées la collecte et la gestion de données de formats variés (textes, images, sons), les méthodes qui permettent de les traiter, dont l'apprentissage automatique, et la validation de ces méthodes, l'analyse et la présentation des résultats, ainsi que l'utilisation transparente et responsable d'agents d'intelligence artificielle à l'intérieur d'un devis de recherche. Le cours repose avant tout sur la pratique, par la réalisation d'un projet de recherche que chaque étudiant·e choisit et mène seul·e ou à deux.
+[Site du cours](https://fas1001.antoinelemor.com) · [Plan de cours](https://fas1001.antoinelemor.com/plan) · [Calendrier](https://fas1001.antoinelemor.com/calendrier) · [Mon parcours](https://fas1001.antoinelemor.com/parcours)
 
-### Pour suivre le cours
+Les textes de la presse, les débats parlementaires et les publications sur les réseaux sociaux constituent autant de matériaux pour la recherche en sciences sociales. Dans ce cours, vous formulerez une question à partir d’un corpus de votre choix. Vous apprendrez à constituer une base, à comparer deux méthodes de classification et à défendre les conclusions de votre analyse.
 
-1. Le [site du cours](https://fas1001.antoinelemor.com) réunit le plan de cours, le calendrier, les guides d'installation, les consignes des exercices et les fiches des évaluations. Créez-y votre profil avant le premier cours et inscrivez-y votre identifiant GitHub.
-2. Acceptez l'invitation à cette organisation, que vous recevez ensuite par courriel. Vos dépôts privés apparaissent alors dans [les dépôts du cours](https://github.com/orgs/fas-1001/repositories) : `exercices-<votre identifiant>` pour les exercices des séances, puis `projet-<nom>` pour le projet de recherche.
-3. Ouvrez chaque dépôt dans [Positron](https://positron.posit.co/) et suivez les indications de son fichier `README.md`. Un envoi sur GitHub (« Commit », puis « Sync ») tient lieu de remise. La page « Mon parcours » du site indique ce qui a été reçu.
+Le projet se réalise seul·e ou à deux. Les séances du jeudi associent une heure de cours et deux heures de pratique dans Positron, avec R et GitHub.
 
-[Site du cours](https://fas1001.antoinelemor.com)  ·  [Descriptif du cours](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/)  ·  [R](https://cran.r-project.org/)  ·  [Positron](https://positron.posit.co/)  ·  [Telling Stories with Data](https://tellingstorieswithdata.com/)
+## Avant le 7 janvier
+
+Créez un [compte GitHub](https://github.com/signup) puis [inscrivez-vous sur le site](https://fas1001.antoinelemor.com/inscription) avec votre identifiant, votre adresse de l’Université et le code du cours. Complétez votre profil et acceptez les invitations avec ce même compte.
+
+Une fois connecté·e, vous aurez accès aux [guides d’installation](https://fas1001.antoinelemor.com/installation). Dans [Mon parcours](https://fas1001.antoinelemor.com/parcours), vous trouverez votre dépôt individuel d’exercices puis, après validation de votre fiche, celui de votre projet.
+
+[Descriptif de l’Université](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/) · [R](https://cran.r-project.org/) · [Positron](https://positron.posit.co/)
