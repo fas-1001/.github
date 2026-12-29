@@ -27,4 +27,4 @@ Une fois connecté·e, vous aurez accès aux guides pour [Windows](https://fas10
 
 **Avril** · Interprétation des résultats et reproduction d’une analyse. Remise du rapport le 22 avril et présentations finales le 29 avril.
 
-[Plan général du trimestre](https://fas1001.antoinelemor.com/fichiers/plan/plan-de-cours.pdf#page=11) · [Descriptif de l’Université](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/) · [R](https://cran.r-project.org/) · [Positron](https://positron.posit.co/)
+[Plan général du trimestre](https://fas1001.antoinelemor.com/fichiers/plan/plan-de-cours.pdf#page=10) · [Descriptif de l’Université](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/) · [R](https://cran.r-project.org/) · [Positron](https://positron.posit.co/)
