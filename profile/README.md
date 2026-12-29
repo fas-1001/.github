@@ -13,11 +13,13 @@ Dans la presse québécoise, quelle place les journaux accordent-ils au coût de
 
 Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individuellement ou à deux. Vous apprendrez à constituer un corpus, à évaluer deux méthodes de classement et à expliquer ce que les résultats permettent de conclure. Chaque jeudi, une heure de cours prépare deux heures de pratique avec R dans Positron.
 
+[Diapositives et PDF des séances](https://fas1001.antoinelemor.com/seances) / [Accès aux bases](https://fas1001.antoinelemor.com/guides/acces) / [Annotation dans Doccano](https://fas1001.antoinelemor.com/guides/annotation) / [Distillation](https://fas1001.antoinelemor.com/guides/distillation)
+
 ## Avant le 7 janvier
 
 Prévoyez une trentaine de minutes. Créez un [compte GitHub](https://github.com/signup), puis [inscrivez-vous sur le site du cours](https://fas1001.antoinelemor.com/inscription) avec votre identifiant GitHub, votre adresse de l’Université et le code communiqué sur StudiUM. Complétez votre profil et acceptez les invitations avec ce même compte GitHub.
 
-Après connexion, ouvrez le [guide de préparation](https://fas1001.antoinelemor.com/installation) et demandez une offre étudiante gratuite pour travailler avec un agent d’IA. Apportez votre ordinateur portable et son chargeur. Nous installerons les logiciels ensemble en classe.
+Après connexion, ouvrez le [guide de préparation](https://fas1001.antoinelemor.com/installation) et demandez les offres étudiantes gratuites de Codex et de Kiro si vous y êtes admissible pour travailler avec un agent d’IA. Apportez votre ordinateur portable et son chargeur. Nous installerons les logiciels ensemble en classe.
 
 [Préparer la première séance](https://fas1001.antoinelemor.com/installation) / [Windows](https://fas1001.antoinelemor.com/installation/windows) / [macOS](https://fas1001.antoinelemor.com/installation/macos)
 
