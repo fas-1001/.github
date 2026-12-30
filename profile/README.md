@@ -13,11 +13,9 @@ Dans la presse québécoise, quelle place les journaux accordent-ils au coût de
 
 Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individuellement ou à deux. Vous apprendrez à constituer un corpus, à évaluer deux méthodes de classement et à expliquer ce que les résultats permettent de conclure. Chaque jeudi, une heure de cours prépare deux heures de pratique avec R dans Positron.
 
-## Avant le 7 janvier
+## Avant le premier cours
 
-Prévoyez une trentaine de minutes. Créez un [compte GitHub](https://github.com/signup), puis [inscrivez-vous sur le site du cours](https://fas1001.antoinelemor.com/inscription) avec votre identifiant GitHub, votre adresse de l’Université et le code communiqué sur StudiUM. Complétez votre profil et acceptez les invitations avec ce même compte GitHub.
-
-Après connexion, ouvrez le [guide de préparation des comptes](https://fas1001.antoinelemor.com/installation). Demandez les offres étudiantes gratuites de Codex et de Kiro si vous y êtes admissible. Apportez votre ordinateur portable et son chargeur.
+[Préparer ses comptes](https://fas1001.antoinelemor.com/installation) prend environ 30 minutes. Ouvrez le guide avec le message reçu sur StudiUM. Il vous accompagne de la création du compte GitHub à la vérification de votre dépôt. Vous y trouverez aussi comment choisir un agent. Apportez votre ordinateur portable et son chargeur le 7 janvier.
 
 ## En classe le 7 janvier
 
@@ -25,7 +23,7 @@ Après connexion, ouvrez le [guide de préparation des comptes](https://fas1001.
 2. [Essayez l’agent](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide, sans note ni journal, puis fermez-le.
 3. Ouvrez la [consigne de l’exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). À l’étape 1, lisez la fiche [Vérifier son poste](https://fas1001.antoinelemor.com/installation/exercice-01). À l’étape 2, vous commencerez le travail dans Positron.
 
-**Après le cours**, ouvrez les deux lectures du 7 janvier dans les [guides de la séance 1](https://fas1001.antoinelemor.com/guides?seance=1). Le journal de l’agent commence à l’exercice 02. Les guides des séances suivantes préciseront le moment d’installer les autres logiciels.
+**Après le cours**, ouvrez le guide [Du premier exercice à une question de recherche](https://fas1001.antoinelemor.com/guides/lecture-01). Le journal de l’agent commence à l’exercice 02. Les guides des séances suivantes préciseront le moment d’installer les autres logiciels.
 
 ## Votre espace de travail
 
