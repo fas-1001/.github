@@ -11,7 +11,7 @@ FAS 1001 / Hiver 2027
 
 Dans la presse québécoise, quelle place les journaux accordent-ils au coût des politiques climatiques ? Pour comparer la couverture de cette question au Québec et ailleurs au Canada, il faut pouvoir reconnaître un même argument dans des milliers d’articles, en français et en anglais. Comment savoir si la comparaison tient encore lorsque le modèle se trompe ?
 
-Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individuellement ou à deux. Vous apprendrez à constituer un corpus, à évaluer deux méthodes de classement et à expliquer ce que les résultats permettent de conclure. Chaque jeudi, une heure de cours prépare deux heures de pratique avec R dans Positron.
+Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individuellement ou à deux. Si vous choisissez la presse, vous pouvez décrire la couverture d’un seul journal ou en comparer plusieurs. Vous apprendrez à constituer un corpus, à évaluer deux méthodes de classement et à expliquer ce que les résultats permettent de conclure. Chaque jeudi, une heure de cours prépare deux heures de pratique avec R dans Positron.
 
 ## Avant le premier cours
 
@@ -19,8 +19,8 @@ Prévoyez 30 minutes pour [préparer vos comptes](https://fas1001.antoinelemor.c
 
 ## En classe le 7 janvier
 
-1. [Installez Git, R, Positron, Codex CLI et Kiro CLI](https://fas1001.antoinelemor.com/installation/seance-1), puis clonez votre dépôt avec nous.
-2. [Essayez un des deux agents](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide, sans note ni journal, puis fermez-le.
+1. [Installez Git, R, Positron, Codex CLI et Kiro CLI](https://fas1001.antoinelemor.com/installation/seance-1), puis suivez ma démonstration pour cloner votre dépôt d’exercices.
+2. [Essayez un des deux agents](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide hors du dépôt, sans note ni journal, puis fermez-le.
 3. **Exercice 01 (55 min).** Après avoir validé l’installation, le clonage et l’essai dans Amphi, ouvrez l’[exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). Vous commencerez par le guide « Vérifier son poste » (2 min). Validez ses trois étapes pour ouvrir l’étape 2 et produire le bilan dans `01-installation`.
 
 **Après la séance**, lisez [Formuler une question sur la presse](https://fas1001.antoinelemor.com/guides/lecture-01). Avant le 14 janvier, terminez la lecture [Travailler avec un agent dans Positron](https://fas1001.antoinelemor.com/guides/lecture-02). Le journal d’utilisation de l’IA commence à l’exercice 02.
@@ -32,10 +32,10 @@ Vous trouverez les adresses de vos dépôts privés sous **Mes dépôts de trava
 | Quand | Où travailler | Ce que vous y ferez |
 |---|---|---|
 | Le 7 janvier | Votre dépôt d’exercices | Ouvrir un extrait de presse canadienne dans R et envoyer votre premier travail sur GitHub. |
-| Du 14 au 21 janvier | Votre [fiche de projet](https://fas1001.antoinelemor.com/projet) | Formuler une question, choisir une base de données et soumettre la fiche. |
+| Du 14 au 21 janvier | Votre [fiche de projet](https://fas1001.antoinelemor.com/projet) | Enregistrer votre question et la base envisagée le 14 janvier. Ajouter le titre et choisir « Soumettre ma fiche » au plus tard le 21 janvier. |
 | Après validation de la fiche | Votre dépôt de recherche | Réunir les données, les analyses et le rapport. Si vous travaillez à deux, vous partagez ce dépôt. |
 
-## De la question aux résultats
+## Présentations et exemples de projets de recherche
 
 [Diapositives et PDF des séances](https://fas1001.antoinelemor.com/seances) / [Accès aux bases](https://fas1001.antoinelemor.com/guides/acces) / [Annotation dans Doccano](https://fas1001.antoinelemor.com/guides/annotation) / [Distillation](https://fas1001.antoinelemor.com/guides/distillation)
 
