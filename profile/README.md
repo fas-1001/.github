@@ -15,11 +15,11 @@ Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individu
 
 ## Avant le premier cours
 
-[Préparer ses comptes](https://fas1001.antoinelemor.com/installation) prend environ 30 minutes. Ouvrez le guide avec le message reçu sur StudiUM. Il vous accompagne de la création du compte GitHub à la vérification de votre dépôt. Vous y trouverez aussi comment choisir un agent. Apportez votre ordinateur portable et son chargeur le 7 janvier.
+[Préparer ses comptes](https://fas1001.antoinelemor.com/installation) prend environ 30 minutes. Ouvrez le guide avec le message reçu sur StudiUM. Il vous accompagne de la création du compte GitHub à la vérification de votre dépôt. Suivez aussi les étapes pour demander les deux offres étudiantes, celle de Codex et celle de Kiro. Aucun achat n’est nécessaire. Apportez votre ordinateur portable et son chargeur le 7 janvier.
 
 ## En classe le 7 janvier
 
-1. [Installez Git, R, Positron et un agent](https://fas1001.antoinelemor.com/installation/seance-1) puis [clonez votre dépôt](https://fas1001.antoinelemor.com/installation/clonage) avec nous.
+1. [Installez Git, R, Positron, Codex CLI et Kiro CLI](https://fas1001.antoinelemor.com/installation/seance-1), puis clonez votre dépôt avec nous.
 2. [Essayez l’agent](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide, sans note ni journal, puis fermez-le.
 3. Ouvrez la [consigne de l’exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). À l’étape 1, lisez la fiche [Vérifier son poste](https://fas1001.antoinelemor.com/installation/exercice-01). À l’étape 2, vous commencerez le travail dans Positron.
 
