@@ -15,15 +15,15 @@ Dans ce cours, vous mènerez une recherche sur un sujet de votre choix, individu
 
 ## Avant le premier cours
 
-Prévoyez 30 minutes pour [préparer vos comptes](https://fas1001.antoinelemor.com/installation). Gardez sous la main le code reçu sur StudiUM. Créez votre compte GitHub si nécessaire, inscrivez-vous dans Amphi et demandez les offres étudiantes de Codex et de Kiro. Aucun achat n’est nécessaire. Apportez votre ordinateur portable et son chargeur le 7 janvier.
+Prévoyez 30 minutes pour [préparer vos comptes](https://fas1001.antoinelemor.com/installation). Gardez sous la main le code reçu sur StudiUM. Créez votre compte GitHub si nécessaire, inscrivez-vous sur le site du cours et demandez les offres étudiantes de Codex et de Kiro. Aucun achat n’est nécessaire. Apportez votre ordinateur portable et son chargeur le 7 janvier.
 
 ## En classe le 7 janvier
 
 1. [Installez Git, R, Positron, Codex CLI et Kiro CLI](https://fas1001.antoinelemor.com/installation/seance-1), puis suivez ma démonstration pour cloner votre dépôt d’exercices.
 2. [Essayez un des deux agents](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide hors du dépôt, sans note ni journal, puis fermez-le.
-3. **Exercice 01 (55 min).** Après avoir validé l’installation, le clonage et l’essai dans Amphi, ouvrez l’[exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). Vous commencerez par le guide « Vérifier son poste » (2 min). Validez ses trois étapes pour ouvrir l’étape 2 et produire le bilan dans `01-installation`.
+3. **Exercice 01 (55 min).** Après avoir validé l’installation, le clonage et l’essai, ouvrez l’[exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). Vous commencerez par le guide « Vérifier son poste » (2 min). Validez ses trois étapes pour ouvrir l’étape 2 et produire le bilan dans `01-installation`.
 
-**Après la séance**, lisez [Formuler une question sur la presse](https://fas1001.antoinelemor.com/guides/lecture-01). Avant le 14 janvier, terminez la lecture [Travailler avec un agent dans Positron](https://fas1001.antoinelemor.com/guides/lecture-02). Le journal d’utilisation de l’IA commence à l’exercice 02.
+**Avant le 14 janvier**, ouvrez la séance 02 et lisez [Travailler avec un agent dans Positron](https://fas1001.antoinelemor.com/guides/lecture-02). Vous vérifierez si la moyenne des vues de six vidéos suffit à décrire leur audience.
 
 ## Votre espace de travail
 
