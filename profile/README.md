@@ -23,7 +23,7 @@ Prévoyez 30 minutes pour [préparer vos comptes](https://fas1001.antoinelemor.c
 2. [Essayez un des deux agents](https://fas1001.antoinelemor.com/installation/premier-essai) dans un dossier vide hors du dépôt, sans note ni journal, puis fermez-le.
 3. **Exercice 01 (55 min).** Après avoir validé l’installation, le clonage et l’essai, ouvrez l’[exercice 01](https://fas1001.antoinelemor.com/exercices/01-installation). Vous commencerez par le guide « Vérifier son poste » (2 min). Validez ses trois étapes pour ouvrir l’étape 2 et produire le bilan dans `01-installation`.
 
-**Avant le 14 janvier**, ouvrez la séance 02 et lisez [Travailler avec un agent dans Positron](https://fas1001.antoinelemor.com/guides/lecture-02). Vous vérifierez si la moyenne des vues de six vidéos suffit à décrire leur audience.
+Dans la [lecture obligatoire du 14 janvier](https://fas1001.antoinelemor.com/guides/lecture-02), vous apprendrez à interpréter une moyenne en vérifiant si le titre d’un article rend bien compte de l’audience de six vidéos publiées sur YouTube.
 
 ## Votre espace de travail
 
@@ -52,4 +52,4 @@ Après connexion au site du cours, ouvrez les deux présentations d’un même p
 
 ---
 
-[Programme du trimestre](https://fas1001.antoinelemor.com/fichiers/plan/plan-de-cours.pdf#page=11) / [Description du cours à l’Université](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/)
+[Programme du trimestre](https://fas1001.antoinelemor.com/fichiers/plan/plan-de-cours.pdf#page=7) / [Description du cours à l’Université](https://admission.umontreal.ca/cours-et-horaires/cours/fas-1001/)
